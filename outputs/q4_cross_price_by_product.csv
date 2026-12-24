@@ -1,0 +1,56 @@
+product,cat_name,private_label,cross_elasticity
+ACT Kids Bblgum Fluor Rns 532 ml,Mouthwash: Rinses & sprays,False,0.1564839530121163
+ACT Mint A/Cav Fluor Rns 532 ml,Mouthwash: Rinses & sprays,False,-0.10350466453705406
+ACT Rstr Cl Splsh Mint Mw 532 ml,Mouthwash: Antiseptic,False,0.010750504623961854
+Colgate Spearmint Wisp 16 ct,Mouthwash: Rinses & sprays,False,-0.19020904042088638
+Crest Ph Cln Mint Rinse 1 lt,Mouthwash: Antiseptic,False,0.31746941037459686
+Crest Ph Whtg Cln Mint Tp 4.2 oz,Mouthwash: Rinses & sprays,False,-0.023775799137328246
+DiGiorno Pepp Pizza 28.3 oz,Frozen pizza,False,0.24831272457217088
+DiGiorno Supreme Pizza 32.7 oz,Frozen pizza,False,0.29105581973673234
+DiGiorno Three Meat 29.8 oz,Frozen pizza,False,0.2992668848384512
+Freschetta 4 Cheese Pizza 26.11 oz,Frozen pizza,False,0.7096932475889193
+Freschetta Brck Ovn Itl Pep Pz 22.7 oz,Frozen pizza,False,0.29880228117917745
+Freschetta Pepperoni Pizza 27.35 oz,Frozen pizza,False,0.7071757390539393
+General Mills Cheerios 12 oz,Cereal: Family,False,0.8497933300473042
+General Mills Cheerios 18 oz,Cereal: Family,False,0.41031667329741556
+General Mills Honey Nut Cheerios 12.25 oz,Cereal: Family,False,-0.10447887307747242
+Kellogg's Bite Size Mini Wheat 18 oz,Cereal: Family,False,1.1052024610948583
+Kellogg's Froot Loops 12.2 oz,Cereal: Kids,False,1.1028512440391804
+Kellogg's Frosted Flakes 15 oz,Cereal: Kids,False,0.9900948843859105
+Listerine Cl Mint Antsptc Mw 1 lt,Mouthwash: Antiseptic,False,0.09003915816607233
+Listerine Cl Mint Antsptc Mw 500 ml,Mouthwash: Antiseptic,False,0.5831390333397618
+Listerine Frs Brst Antspc Mw 1 lt,Mouthwash: Antiseptic,False,0.1829599398443913
+MKSL Dutch Pretzels 16 oz,Pretzels,False,0.8526792316389381
+MKSL Mini Twist Pretzels 16 oz,Pretzels,False,1.451627061772534
+MKSL Pretzel Sticks 16 oz,Pretzels,False,0.9011264033737528
+Newman's Own 4 Cheese Pizza 13.3 oz,Frozen pizza,False,0.6114853565740322
+Newman's Own Pepperoni Pizza 13.2 oz,Frozen pizza,False,0.2682661711134884
+Newman's Own Supreme Pizza 14.7 oz,Frozen pizza,False,0.6952147958896231
+Post Fm Sz Hnybnch Ot Alm 18 oz,Cereal: Adult,False,1.231749862359187
+Post Fruity Pebbles 11 oz,Cereal: Kids,False,0.6562236235159999
+Post Hny Bn Ots Hny Rstd 18 oz,Cereal: Adult,False,0.46588230255765334
+Private Label Antsptc Spg Mnt Mthws 500 ml,Mouthwash: Antiseptic,True,0.3064210867779972
+Private Label Bl Mint Antsptc Rinse 1.5 lt,Mouthwash: Antiseptic,True,0.362430956182497
+Private Label Bl Mint Antsptc Rinse 500 ml,Mouthwash: Antiseptic,True,0.1995126925440498
+Private Label Bt Sz Frstd Shrd Wht 18 oz,Cereal: Family,True,0.5981338818027999
+Private Label Honey Nut Toastd Oats 12.25 oz,Cereal: Family,True,1.4651030549232733
+Private Label Mini Twist Pretzels 15 oz,Pretzels,True,-0.020691875296255713
+Private Label Pretzel Sticks 15 oz,Pretzels,True,0.29657341176405083
+Private Label Raisin Bran 20 oz,Cereal: Adult,True,0.5779137759958122
+Private Label Sr Crust 3 Meat Pizza 30.5 oz,Frozen pizza,True,0.23692176598202383
+Private Label Sr Crust Pepprn Pizza 29.6 oz,Frozen pizza,True,0.6587075511339421
+Private Label Sr Crust Suprm Pizza 32.7 oz,Frozen pizza,True,0.5701625710277636
+Private Label Twist Pretzels 15 oz,Pretzels,True,-0.0001397441307997957
+Quaker Cap N Crunch 14 oz,Cereal: Kids,False,-1.5603961302229663
+Quaker Cap N Crunch Berries 13 oz,Cereal: Kids,False,-0.1290828893067013
+Quaker Life Original 13 oz,Cereal: Family,False,-1.7088168762205185
+Rold Gold Braided Honey Wht 10 oz,Pretzels,False,0.4505393148182317
+Rold Gold Pretzel Sticks 16 oz,Pretzels,False,0.4240773359340294
+Rold Gold Tiny Twists Prtzl 16 oz,Pretzels,False,0.3700477563088569
+Scope Orig Mint Mouthwash 1 lt,Mouthwash: Rinses & sprays,False,0.16702206692953922
+Shurgd Mini Pretzels 16 oz,Pretzels,False,0.1451315141069087
+Shurgd Pretzel Rods 12 oz,Pretzels,False,-0.09104144587400005
+Shurgd Pretzel Sticks 16 oz,Pretzels,False,0.3345101889537524
+Snyder's Ff Mini Pretzels 16 oz,Pretzels,False,0.6842817150812347
+Snyder's Pretzel Rods 10 oz,Pretzels,False,0.145517562908656
+Snyder's Sourdough Nibblers 16 oz,Pretzels,False,0.5280943552813968

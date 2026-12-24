@@ -1,0 +1,56 @@
+cat_name,product,low,p5,typical,p95,high,usual_swing_%
+Cereal: Adult,Private Label Raisin Bran 20 oz,0.93,1.58,1.78,1.97,2.0,19.796954314720804
+Cereal: Adult,Post Fm Sz Hnybnch Ot Alm 18 oz,1.39,2.61,3.24,3.73,3.73,30.02680965147453
+Cereal: Adult,Post Hny Bn Ots Hny Rstd 18 oz,0.84,2.63,3.27,3.49,4.99,24.641833810888258
+Cereal: Family,Private Label Honey Nut Toastd Oats 12.25 oz,1.07,1.59,1.8,1.96,1.99,18.877551020408156
+Cereal: Family,Private Label Bt Sz Frstd Shrd Wht 18 oz,1.03,1.87,2.11,2.45,2.49,23.67346938775511
+Cereal: Family,Quaker Life Original 13 oz,0.91,1.91,2.74,3.59,4.42,46.7966573816156
+Cereal: Family,General Mills Honey Nut Cheerios 12.25 oz,1.5,1.95,2.79,3.19,3.39,38.87147335423198
+Cereal: Family,General Mills Cheerios 12 oz,0.99,2.0,2.84,3.29,3.56,39.209726443769
+Cereal: Family,Kellogg's Bite Size Mini Wheat 18 oz,1.54,2.5,3.29,3.89,4.2,35.732647814910024
+Cereal: Family,General Mills Cheerios 18 oz,1.5,2.62,4.39,4.79,5.19,45.302713987473894
+Cereal: Kids,Quaker Cap N Crunch 14 oz,1.0,1.89,2.59,2.98,3.09,36.5771812080537
+Cereal: Kids,Quaker Cap N Crunch Berries 13 oz,1.06,1.89,2.59,2.96,3.09,36.14864864864865
+Cereal: Kids,Post Fruity Pebbles 11 oz,1.2,1.9660000000000002,2.6,2.99,3.63,34.24749163879598
+Cereal: Kids,Kellogg's Froot Loops 12.2 oz,1.45,1.98,2.99,3.38,3.77,41.42011834319527
+Cereal: Kids,Kellogg's Frosted Flakes 15 oz,1.0,1.99,2.99,3.37,3.86,40.94955489614244
+Frozen pizza,Private Label Sr Crust 3 Meat Pizza 30.5 oz,1.79,2.96,3.34,4.79,5.49,38.20459290187892
+Frozen pizza,Private Label Sr Crust Pepprn Pizza 29.6 oz,1.78,2.97,3.34,4.79,5.29,37.99582463465553
+Frozen pizza,Private Label Sr Crust Suprm Pizza 32.7 oz,1.79,2.96,3.34,4.79,5.29,38.20459290187892
+Frozen pizza,Newman's Own 4 Cheese Pizza 13.3 oz,2.99,4.99,5.99,6.59,6.99,24.27921092564491
+Frozen pizza,Newman's Own Pepperoni Pizza 13.2 oz,3.25,4.939000000000001,5.99,6.59,6.99,25.053110773899835
+Frozen pizza,Newman's Own Supreme Pizza 14.7 oz,4.0,4.49,5.99,6.59,6.99,31.86646433990895
+Frozen pizza,DiGiorno Three Meat 29.8 oz,4.0,4.52,6.22,6.99,7.49,35.33619456366238
+Frozen pizza,DiGiorno Pepp Pizza 28.3 oz,4.17,4.53,6.29,6.99,7.49,35.1931330472103
+Frozen pizza,DiGiorno Supreme Pizza 32.7 oz,4.19,4.52,6.29,6.99,7.49,35.33619456366238
+Frozen pizza,Freschetta 4 Cheese Pizza 26.11 oz,3.99,4.49,6.49,7.49,7.89,40.05340453938585
+Frozen pizza,Freschetta Brck Ovn Itl Pep Pz 22.7 oz,3.94,4.49,6.49,7.49,8.91,40.05340453938585
+Frozen pizza,Freschetta Pepperoni Pizza 27.35 oz,2.37,4.49,6.49,7.49,7.89,40.05340453938585
+Mouthwash: Antiseptic,Private Label Bl Mint Antsptc Rinse 500 ml,0.53,0.97,1.54,2.59,3.08,62.54826254826254
+Mouthwash: Antiseptic,Private Label Antsptc Spg Mnt Mthws 500 ml,0.66,0.96,1.55,2.59,4.18,62.934362934362944
+Mouthwash: Antiseptic,Private Label Bl Mint Antsptc Rinse 1.5 lt,1.0,2.72,2.99,4.53,4.69,39.95584988962473
+Mouthwash: Antiseptic,Listerine Cl Mint Antsptc Mw 500 ml,1.3,2.99,3.99,4.59,5.14,34.85838779956426
+Mouthwash: Antiseptic,Listerine Cl Mint Antsptc Mw 1 lt,1.93,3.99,4.87,5.39,6.19,25.97402597402596
+Mouthwash: Antiseptic,Listerine Frs Brst Antspc Mw 1 lt,1.99,3.99,4.87,5.39,7.59,25.97402597402596
+Mouthwash: Antiseptic,ACT Rstr Cl Splsh Mint Mw 532 ml,2.49,3.99,4.99,4.99,4.99,20.040080160320638
+Mouthwash: Antiseptic,Crest Ph Cln Mint Rinse 1 lt,2.5,4.4,4.99,5.69,6.91,22.671353251318106
+Mouthwash: Rinses & sprays,Crest Ph Whtg Cln Mint Tp 4.2 oz,1.25,2.49,3.15,3.59,11.46,30.640668523676872
+Mouthwash: Rinses & sprays,Scope Orig Mint Mouthwash 1 lt,1.79,2.99,4.21,4.49,5.29,33.40757238307349
+Mouthwash: Rinses & sprays,ACT Kids Bblgum Fluor Rns 532 ml,2.29,3.99,4.59,4.99,5.19,20.040080160320638
+Mouthwash: Rinses & sprays,ACT Mint A/Cav Fluor Rns 532 ml,1.75,3.99,4.59,4.99,4.99,20.040080160320638
+Mouthwash: Rinses & sprays,Colgate Spearmint Wisp 16 ct,1.0,3.99,7.99,7.99,7.99,50.06257822277846
+Pretzels,Private Label Mini Twist Pretzels 15 oz,0.89,0.97,1.24,1.56,1.83,37.82051282051282
+Pretzels,Private Label Pretzel Sticks 15 oz,0.86,0.97,1.24,1.55,1.69,37.41935483870969
+Pretzels,Private Label Twist Pretzels 15 oz,0.8,0.97,1.25,1.57,1.69,38.21656050955414
+Pretzels,Shurgd Mini Pretzels 16 oz,0.66,1.32,1.74,2.2350000000000003,3.49,40.93959731543625
+Pretzels,Shurgd Pretzel Sticks 16 oz,0.55,1.32,1.75,2.22,3.49,40.54054054054055
+Pretzels,Shurgd Pretzel Rods 12 oz,0.66,1.37,1.79,2.3439999999999963,3.49,41.55290102389068
+Pretzels,MKSL Pretzel Sticks 16 oz,1.8,2.0,2.24,2.56,2.79,21.875
+Pretzels,MKSL Mini Twist Pretzels 16 oz,1.61,2.0,2.25,2.58,2.79,22.480620155038768
+Pretzels,MKSL Dutch Pretzels 16 oz,1.95,2.0,2.355,2.5714999999999963,2.79,22.22438265603722
+Pretzels,Snyder's Pretzel Rods 10 oz,1.0,1.79,2.49,2.69,2.72,33.45724907063197
+Pretzels,Rold Gold Braided Honey Wht 10 oz,1.65,2.365500000000001,2.89,3.29,3.29,28.100303951367756
+Pretzels,Rold Gold Pretzel Sticks 16 oz,1.65,2.3,2.89,3.29,3.29,30.091185410334354
+Pretzels,Rold Gold Tiny Twists Prtzl 16 oz,1.65,2.3840000000000012,2.89,3.29,3.29,27.537993920972603
+Pretzels,Snyder's Ff Mini Pretzels 16 oz,1.99,2.49,2.99,3.29,3.29,24.316109422492392
+Pretzels,Snyder's Sourdough Nibblers 16 oz,2.06,2.49,2.99,3.29,3.29,24.316109422492392

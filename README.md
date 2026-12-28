@@ -2,7 +2,7 @@
 
 ## What I wanted to find out
 
-I wanted to understand how price, promotions and data from Nielsen move grocery sales and how we can best leverage it to make strategic decisions. Using three years of weekly sales from a grocery chain, I set out to answer three questions:
+I wanted to understand how price, promotions and data from dunnhumby move grocery sales and how we can best leverage it to make strategic decisions. Using three years of weekly sales from a grocery chain, I set out to answer three questions:
 
 - **Which prices should the store cut, and which could it raise?**
 - **Which promotions actually work:** a price cut, a display, or an ad in the weekly flyer?
@@ -50,7 +50,7 @@ The textbook version of this formula uses conversion rates, but this data only r
 
 # Findings
 
-The biggest thing I noticed is that pizza is very price sensitive. For a discount 30% off, it was selling almost 3x times what it normally does. Kids cereal was also the next most price sensitive with selling x amount at 30% discount
+The biggest thing I noticed is that pizza is very price sensitive. For a discount 30% off, it was selling almost 3x times what it normally does. Kids cereal was also the next most price sensitive with selling 2.2x at 30% discount
 
 how shoppers find out about the deal matters more than how big the discount is. Take two promotions with the same ~22% discount:
 In the store's weekly flyer: A product generally sold 2.9 times as in a normal week.

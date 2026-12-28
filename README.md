@@ -8,7 +8,7 @@ I wanted to understand how price, promotions and data from dunnhumby move grocer
 - **Which promotions actually work:** a price cut, a display, or an ad in the weekly flyer?
 - **How do big brands and the store's own brand compete** when one of them goes on sale?
 
-I worked through the 11 questions in dunnhumby's (Thank you dunhumby) user guide for this dataset, and added a few of my own along the way.
+I worked through the 11 questions in dunnhumby's (Thank you dunnhumby) user guide for this dataset, and added a few of my own along the way.
 
 ## The data
 
@@ -50,7 +50,7 @@ The textbook version of this formula uses conversion rates, but this data only r
 
 # Findings
 
-The biggest thing I noticed is that pizza is very price sensitive. For a discount 30% off, it was selling almost 3x times what it normally does. Kids cereal was also the next most price sensitive with selling 2.2x at 30% discount
+The biggest thing I noticed is that pizza is very price sensitive. For a discount 30% off, it was selling almost 3x what it normally does. Kids cereal was also the next most price sensitive with selling 2.2x at 30% discount
 
 how shoppers find out about the deal matters more than how big the discount is. Take two promotions with the same ~22% discount:
 In the store's weekly flyer: A product generally sold 2.9 times as in a normal week.
@@ -58,7 +58,7 @@ Only sale sticker on the shelf: sold 1.3 times as it would in a normal week.
 
 I was also curious since I'd been hearing about hoarding and bulking , if promotions make customers stock up. While it may be the case in other industries, within this dataset it looks like customers mostly don't stock up in large amounts of food and groceries. Nearly all the extra sales came from more or other customers buying. Not from bulk purchases.
 
-Which makes sense if you think about storage and refridgreator space.
+Which makes sense if you think about storage and refrigerator space.
 
 Additionally,
 

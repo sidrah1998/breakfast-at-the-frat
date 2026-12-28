@@ -41,7 +41,7 @@ The textbook version of this formula uses conversion rates, but this data only r
 **8. Split everything by region and store type.** I compared Midwest stores with Texas stores, and value stores with mainstream and upscale stores.
 
 **9. Designed the charts so the results are easy to read.**
-- **Color by subcategory:** each category has its own color, and its subcategories use lighter and darker shades of it (light, medium and dark orange for kids', family and adult cereal; dark and light gold for antiseptic mouthwash and rinses & sprays). That way you can tell the subcategories apart and still see at a glance which category they belong to.
+- **Color by subcategory:** each category has its own color, and its subcategories use lighter and darker shades of it (light, medium and dark red for kids', family and adult cereal; dark and light teal for antiseptic mouthwash and rinses & sprays). That way you can tell the subcategories apart and still see at a glance which category they belong to.
 - **Picking the right chart for each question:** a dumbbell chart to compare big brands with the store brand side by side; one small panel per category when there were too many lines for one chart; and a ranged bar for each product's price range.
 - **Showing results in plain terms:** instead of raw elasticity numbers like −2.96, I show "% more units sold after a 10% price cut," and I shade the zone where a discount loses revenue.
 - **Keeping it honest:** I hid data points based on fewer than 100 store-weeks, and labelled groups that have no store brand instead of leaving gaps.

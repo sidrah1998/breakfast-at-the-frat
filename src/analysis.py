@@ -149,10 +149,10 @@ CAT4_ORDER = ["Pretzels", "Cold cereal", "Frozen pizza", "Mouthwash"]
 CAT_ORDER = ["Pretzels", "Cereal: Kids", "Cereal: Family", "Cereal: Adult", "Frozen pizza",
              "Mouthwash: Antiseptic", "Mouthwash: Rinses & sprays"]
 # Subcategories share their category's color in lighter / darker shades, so they still read as one category.
-COLORS = {"Pretzels": "#257de0",
-          "Cereal: Kids": "#f9a46e", "Cereal: Family": "#f47230", "Cereal: Adult": "#b5461a",
-          "Frozen pizza": "#00b894",
-          "Mouthwash: Antiseptic": "#b07a00", "Mouthwash: Rinses & sprays": "#f5be2e"}
+COLORS = {"Pretzels": "#2B2B2B",
+          "Cereal: Kids": "#FF8A70", "Cereal: Family": "#EB1700", "Cereal: Adult": "#A31000",
+          "Frozen pizza": "#F2A900",
+          "Mouthwash: Antiseptic": "#0F7A75", "Mouthwash: Rinses & sprays": "#6CC5BF"}
 PARENT = {"Pretzels": "Pretzels", "Cereal: Kids": "Cold cereal", "Cereal: Family": "Cold cereal", "Cereal: Adult": "Cold cereal",
           "Frozen pizza": "Frozen pizza", "Mouthwash: Antiseptic": "Mouthwash", "Mouthwash: Rinses & sprays": "Mouthwash"}
 SHORT = {c: c.split(": ")[-1] for c in CAT_ORDER}            # "Kids", "Antiseptic", ... for small-multiple panels
@@ -319,7 +319,7 @@ cat_bt = cat_bt.reindex(pd.MultiIndex.from_product([CAT_ORDER, BT]))
 cat_bt.to_csv(OUT / "q3b_elasticity_by_category_brand_type.csv")
 print(cat_bt.round(2))
 
-pal = {"Big brands": "#257de0", "Private label": "#f47230"}
+pal = {"Big brands": "#EB1700", "Private label": "#2B2B2B"}
 row_order = ["Frozen pizza", "Mouthwash: Antiseptic", "Mouthwash: Rinses & sprays",
              "Cereal: Kids", "Cereal: Family", "Cereal: Adult", "Pretzels"]    # top to bottom
 breakeven = (0.9 ** -1 - 1) * 100                                             # +11.1%: revenue stays flat
@@ -435,7 +435,7 @@ print(steal_tbl.round(1))
 
 fig, ax = plt.subplots(figsize=(8.5, 5))
 scen = list(steal_tbl.columns)
-pal2 = {scen[0]: "#257de0", scen[1]: "#f47230"}
+pal2 = {scen[0]: "#EB1700", scen[1]: "#2B2B2B"}
 rows = PL_SEGS[::-1]
 h = .34
 for j, sc in enumerate(scen):
@@ -556,7 +556,7 @@ print("\nPromo store-weeks behind each number:"); print(q_n)
 print("\nLift % by category (all quarters):"); print(q_cat.round(0))
 
 fig, ax = plt.subplots(figsize=(8, 4.4))
-pal = {"Big brands": "#257de0", "Private label": "#f47230"}
+pal = {"Big brands": "#EB1700", "Private label": "#2B2B2B"}
 w = .36
 for j, bt in enumerate(BT):
     xs = np.arange(4) + (j - .5) * w
@@ -628,8 +628,8 @@ to_pct = lambda e: (0.9 ** e - 1) * 100
 rows = CAT_ORDER[::-1]
 fig, axes = plt.subplots(1, 2, figsize=(12, 5), sharey=True)
 for ax, table, title, cols, pal in [
-        (axes[0], q8_elas, "Q8. By region", ["Midwest", "Texas"], ["#257de0", "#f47230"]),
-        (axes[1], q9_elas, "Q9. By store tier", ["Value", "Mainstream", "Upscale"], ["#9cc3f0", "#257de0", "#123f73"])]:
+        (axes[0], q8_elas, "Q8. By region", ["Midwest", "Texas"], ["#EB1700", "#2B2B2B"]),
+        (axes[1], q9_elas, "Q9. By store tier", ["Value", "Mainstream", "Upscale"], ["#FF8A70", "#EB1700", "#A31000"])]:
     pct = to_pct(table.loc[rows, cols])
     for i, c in enumerate(rows):
         ax.plot([pct.loc[c].min(), pct.loc[c].max()], [i, i], color="#d0d0d0", lw=2.5, zorder=1)
